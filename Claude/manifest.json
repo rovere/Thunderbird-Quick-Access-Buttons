@@ -1,0 +1,21 @@
+{
+  "manifest_version": 2,
+  "name": "Claude - Quick Access",
+  "description": "This extension adds a simple button to your Spaces toolbar that opens in a new tab, providing you with one-click access to Anthropic Claude.",
+  "version": "0.1",
+  "author": "rovere",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "@rovere.claude.qa",
+      "strict_min_version": "106.0"
+    }
+  },
+  "icons": {
+    "32": "claude.svg"
+  },
+  "background": {
+    "scripts": [
+      "redirect.js"
+    ]
+  }
+}
